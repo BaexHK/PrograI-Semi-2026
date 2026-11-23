@@ -6,6 +6,7 @@ namespace webapp.Models
     {
         [Key]
         public int idMateria { get; set; }
+
         public int codigo { get; set; }
         public string nombre { get; set; }
         public int uv { get; set; }
